@@ -1,0 +1,53 @@
+{
+  "bars": [
+    {
+      "id": 1,
+      "name": "Menu Bar #1",
+      "items": [
+        { "link": 10000 },
+        { "link": 32001 },
+        { "link": 32002 },
+        { "link": 32003 }
+      ]
+    }
+  ],
+  "menus": [
+    {
+      "link": 10000,
+      "title": "現場写真管理",
+      "items": [
+        { "title": "現場一覧", "method": "m_SiteList", "shortcutAccel": true, "shortcutKey": "1" },
+        { "title": "写真一覧", "method": "m_PhotoList", "shortcutAccel": true, "shortcutKey": "2" },
+        { "title": "(-", "isSeparator": true },
+        { "title": "About 現場写真管理", "method": "m_About" }
+      ]
+    },
+    {
+      "link": 32001,
+      "title": ":xliff:CommonMenuFile",
+      "items": [
+        { "title": ":xliff:CommonMenuItemQuit", "shortcutAccel": true, "shortcutKey": "Q", "action": "quit" }
+      ]
+    },
+    {
+      "link": 32002,
+      "title": ":xliff:CommonMenuEdit",
+      "items": [
+        { "title": ":xliff:CommonMenuItemUndo", "shortcutAccel": true, "shortcutKey": "Z", "action": "undo" },
+        { "title": "(-", "isSeparator": true },
+        { "title": ":xliff:CommonMenuItemCut", "shortcutAccel": true, "shortcutKey": "X", "action": "cut" },
+        { "title": ":xliff:CommonMenuItemCopy", "shortcutAccel": true, "shortcutKey": "C", "action": "copy" },
+        { "title": ":xliff:CommonMenuItemPaste", "shortcutAccel": true, "shortcutKey": "V", "action": "paste" },
+        { "title": ":xliff:CommonMenuItemClear", "action": "clear" },
+        { "title": ":xliff:CommonMenuItemSelectAll", "shortcutAccel": true, "shortcutKey": "A", "action": "selectAll" }
+      ]
+    },
+    {
+      "link": 32003,
+      "title": ":xliff:CommonMenuMode",
+      "items": [
+        { "title": ":xliff:CommonMenuItemDesign", "action": "design" }
+      ]
+    }
+  ]
+}

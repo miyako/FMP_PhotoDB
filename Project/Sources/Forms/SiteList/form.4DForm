@@ -1,0 +1,174 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 0,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 20,
+  "bottomMargin": 20,
+  "events": [
+    "onLoad"
+  ],
+  "windowTitle": "現場一覧",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "headerRect": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 640,
+          "height": 56,
+          "fill": "#2C3E50",
+          "stroke": "#2C3E50"
+        },
+        "headerTitle": {
+          "type": "text",
+          "text": "現場一覧",
+          "left": 20,
+          "top": 14,
+          "width": 200,
+          "height": 28,
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "stroke": "#FFFFFF"
+        },
+        "countLabel": {
+          "type": "input",
+          "dataSource": "Form.countText",
+          "dataSourceTypeHint": "text",
+          "left": 556,
+          "top": 14,
+          "width": 64,
+          "height": 26,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "textAlign": "right",
+          "stroke": "#FFFFFF",
+          "fill": "transparent"
+        },
+        "siteList": {
+          "type": "listbox",
+          "left": 20,
+          "top": 72,
+          "width": 600,
+          "height": 372,
+          "resizingMode": "legacy",
+          "currentItemSource": "Form.selectedSite",
+          "events": [
+            "onDoubleClick"
+          ],
+          "method": "ObjectMethods/siteList.4dm",
+          "columns": [
+            {
+              "name": "colName",
+              "dataSource": "This.name",
+              "width": 150,
+              "minWidth": 100,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrName",
+                "text": "現場名"
+              }
+            },
+            {
+              "name": "colPostal",
+              "dataSource": "This.postalCode",
+              "width": 90,
+              "minWidth": 70,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrPostal",
+                "text": "郵便番号"
+              }
+            },
+            {
+              "name": "colAddress",
+              "dataSource": "This.address",
+              "width": 200,
+              "minWidth": 120,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrAddress",
+                "text": "住所"
+              }
+            },
+            {
+              "name": "colCount",
+              "dataSource": "This.photoCount",
+              "width": 70,
+              "minWidth": 50,
+              "truncateMode": "none",
+              "horizontalAlignment": "center",
+              "header": {
+                "name": "hdrCount",
+                "text": "撮影枚数"
+              }
+            },
+            {
+              "name": "colLast",
+              "dataSource": "This.lastPhotoDate",
+              "width": 90,
+              "minWidth": 80,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrLast",
+                "text": "最終撮影日"
+              }
+            }
+          ],
+          "dataSource": "Form.sites",
+          "listboxType": "collection"
+        },
+        "btnAdd": {
+          "type": "button",
+          "text": "現場を追加",
+          "left": 20,
+          "top": 460,
+          "width": 110,
+          "height": 32,
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/btnAdd.4dm"
+        },
+        "btnPhotos": {
+          "type": "button",
+          "text": "写真一覧",
+          "left": 150,
+          "top": 460,
+          "width": 110,
+          "height": 32,
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/btnPhotos.4dm"
+        },
+        "btnOpen": {
+          "type": "button",
+          "text": "開く",
+          "left": 540,
+          "top": 460,
+          "width": 80,
+          "height": 32,
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/btnOpen.4dm"
+        }
+      }
+    }
+  ],
+  "colorScheme": "light"
+}

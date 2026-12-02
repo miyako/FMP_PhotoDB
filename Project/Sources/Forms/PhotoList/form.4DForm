@@ -1,0 +1,169 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 0,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 20,
+  "bottomMargin": 20,
+  "events": [
+    "onLoad"
+  ],
+  "windowTitle": "写真一覧",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "headerRect": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 640,
+          "height": 56,
+          "fill": "#2C3E50",
+          "stroke": "#2C3E50"
+        },
+        "headerTitle": {
+          "type": "text",
+          "text": "写真一覧",
+          "left": 20,
+          "top": 14,
+          "width": 200,
+          "height": 28,
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "stroke": "#FFFFFF"
+        },
+        "countLabel": {
+          "type": "input",
+          "dataSource": "Form.countText",
+          "dataSourceTypeHint": "text",
+          "left": 556,
+          "top": 14,
+          "width": 64,
+          "height": 26,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "textAlign": "right",
+          "stroke": "#FFFFFF",
+          "fill": "transparent"
+        },
+        "inSearch": {
+          "type": "input",
+          "dataSource": "Form.searchText",
+          "dataSourceTypeHint": "text",
+          "left": 20,
+          "top": 68,
+          "width": 300,
+          "height": 26,
+          "placeholder": "検索"
+        },
+        "btnSearch": {
+          "type": "button",
+          "text": "検索",
+          "left": 330,
+          "top": 66,
+          "width": 80,
+          "height": 30,
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/btnSearch.4dm"
+        },
+        "btnAll": {
+          "type": "button",
+          "text": "全て表示",
+          "left": 420,
+          "top": 66,
+          "width": 90,
+          "height": 30,
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/btnAll.4dm"
+        },
+        "photoList": {
+          "type": "listbox",
+          "left": 20,
+          "top": 108,
+          "width": 600,
+          "height": 336,
+          "resizingMode": "legacy",
+          "currentItemSource": "Form.selectedPhoto",
+          "events": [
+            "onDoubleClick"
+          ],
+          "method": "ObjectMethods/photoList.4dm",
+          "columns": [
+            {
+              "name": "colPhoto",
+              "dataSource": "This.photo",
+              "width": 80,
+              "minWidth": 60,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrPhoto",
+                "text": "写真"
+              }
+            },
+            {
+              "name": "colTitle",
+              "dataSource": "This.photoTitle",
+              "width": 170,
+              "minWidth": 100,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrTitle",
+                "text": "写真タイトル"
+              }
+            },
+            {
+              "name": "colSite",
+              "dataSource": "This.siteName",
+              "width": 130,
+              "minWidth": 80,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrSite",
+                "text": "現場名"
+              }
+            },
+            {
+              "name": "colStamp",
+              "dataSource": "This.createdStamp",
+              "width": 150,
+              "minWidth": 110,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrStamp",
+                "text": "作成日時"
+              }
+            }
+          ],
+          "dataSource": "Form.photos",
+          "listboxType": "collection"
+        },
+        "btnClose": {
+          "type": "button",
+          "text": "閉じる",
+          "left": 540,
+          "top": 460,
+          "width": 80,
+          "height": 32,
+          "action": "cancel"
+        }
+      }
+    }
+  ],
+  "colorScheme": "light"
+}

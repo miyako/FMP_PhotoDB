@@ -1,0 +1,34 @@
+# 4D data, logs and derived files
+[dD][aA][tT][aA]/
+Logs/
+DerivedData/
+Libraries/
+userPreferences.*/
+
+# System files
+.DS_Store
+ehthumbs.db
+Thumbs.db
+
+# Tools provisioned by the 4D skills (see the 4dtools skill)
+/tools/4dcatalog/
+/tools/4dform/
+/tools/4dlsp/
+/tools/4dlang/
+/tools/4dcli/
+/tools/4dfmp12/
+
+# Staged components (fetched artifact; see references/dependencies.md)
+/Components/
+
+# FileMaker source file (upstream author's work - keep out of the repo)
+/Source/
+# downloaded zip of the source file
+/app0123.bin
+
+# Claris product screenshots (upstream author's work)
+/docs/
+
+# Scratch output
+/output/
+/compile.json

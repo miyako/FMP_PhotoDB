@@ -1,0 +1,269 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 0,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 20,
+  "bottomMargin": 20,
+  "events": [
+    "onLoad"
+  ],
+  "windowTitle": "現場情報",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "headerRect": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 640,
+          "height": 56,
+          "fill": "#2C3E50",
+          "stroke": "#2C3E50"
+        },
+        "headerTitle": {
+          "type": "text",
+          "text": "現場情報",
+          "left": 20,
+          "top": 14,
+          "width": 200,
+          "height": 28,
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "stroke": "#FFFFFF"
+        },
+        "lblName": {
+          "type": "text",
+          "text": "現場名",
+          "left": 20,
+          "top": 76,
+          "width": 90,
+          "height": 22
+        },
+        "inName": {
+          "type": "input",
+          "dataSource": "Form.site.name",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 72,
+          "width": 280,
+          "height": 26
+        },
+        "lblPostal": {
+          "type": "text",
+          "text": "郵便番号",
+          "left": 20,
+          "top": 112,
+          "width": 90,
+          "height": 22
+        },
+        "inPostal": {
+          "type": "input",
+          "dataSource": "Form.site.postalCode",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 108,
+          "width": 120,
+          "height": 26
+        },
+        "lblAddress": {
+          "type": "text",
+          "text": "住所",
+          "left": 20,
+          "top": 148,
+          "width": 90,
+          "height": 22
+        },
+        "inAddress": {
+          "type": "input",
+          "dataSource": "Form.site.address",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 144,
+          "width": 380,
+          "height": 26
+        },
+        "lblBuilding": {
+          "type": "text",
+          "text": "建物",
+          "left": 20,
+          "top": 184,
+          "width": 90,
+          "height": 22
+        },
+        "inBuilding": {
+          "type": "input",
+          "dataSource": "Form.site.building",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 180,
+          "width": 380,
+          "height": 26
+        },
+        "lblNote": {
+          "type": "text",
+          "text": "備考",
+          "left": 20,
+          "top": 220,
+          "width": 90,
+          "height": 22
+        },
+        "inNote": {
+          "type": "input",
+          "dataSource": "Form.site.note",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 216,
+          "width": 380,
+          "height": 60,
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "lblPicture": {
+          "type": "text",
+          "text": "画像",
+          "left": 20,
+          "top": 296,
+          "width": 90,
+          "height": 22
+        },
+        "inPicture": {
+          "type": "input",
+          "dataSource": "Form.site.picture",
+          "dataSourceTypeHint": "picture",
+          "left": 120,
+          "top": 292,
+          "width": 220,
+          "height": 160,
+          "enterable": false,
+          "pictureFormat": "proportionalCenter"
+        },
+        "lblCount": {
+          "type": "text",
+          "text": "撮影枚数",
+          "left": 380,
+          "top": 296,
+          "width": 90,
+          "height": 22
+        },
+        "inCount": {
+          "type": "input",
+          "dataSource": "Form.photoCount",
+          "dataSourceTypeHint": "text",
+          "left": 480,
+          "top": 292,
+          "width": 60,
+          "height": 26,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "textAlign": "right"
+        },
+        "lblLast": {
+          "type": "text",
+          "text": "最終撮影日",
+          "left": 380,
+          "top": 332,
+          "width": 90,
+          "height": 22
+        },
+        "inLast": {
+          "type": "input",
+          "dataSource": "Form.lastPhotoDate",
+          "dataSourceTypeHint": "text",
+          "left": 480,
+          "top": 328,
+          "width": 120,
+          "height": 26,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true
+        },
+        "photoList": {
+          "type": "listbox",
+          "left": 380,
+          "top": 372,
+          "width": 240,
+          "height": 140,
+          "resizingMode": "legacy",
+          "currentItemSource": "Form.selectedPhoto",
+          "events": [
+            "onDoubleClick"
+          ],
+          "method": "ObjectMethods/photoList.4dm",
+          "columns": [
+            {
+              "name": "colTitle",
+              "dataSource": "This.photoTitle",
+              "width": 130,
+              "minWidth": 80,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrTitle",
+                "text": "写真タイトル"
+              }
+            },
+            {
+              "name": "colStamp",
+              "dataSource": "This.createdStamp",
+              "width": 110,
+              "minWidth": 90,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrStamp",
+                "text": "撮影日時"
+              }
+            }
+          ],
+          "dataSource": "Form.photos",
+          "listboxType": "collection"
+        },
+        "btnCapture": {
+          "type": "button",
+          "text": "撮影を開始",
+          "left": 20,
+          "top": 468,
+          "width": 110,
+          "height": 32,
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/btnCapture.4dm"
+        },
+        "btnSave": {
+          "type": "button",
+          "text": "保存",
+          "left": 440,
+          "top": 468,
+          "width": 80,
+          "height": 32,
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/btnSave.4dm"
+        },
+        "btnClose": {
+          "type": "button",
+          "text": "閉じる",
+          "left": 540,
+          "top": 468,
+          "width": 80,
+          "height": 32,
+          "action": "cancel"
+        }
+      }
+    }
+  ],
+  "colorScheme": "light"
+}

@@ -1,0 +1,80 @@
+{
+  "sites": [
+    {
+      "fmId": "528571E0-9180-4F07-AFA6-B177C8AFB99F",
+      "name": "富士山",
+      "postalCode": "418-0011",
+      "address": "富士山頂郵便局",
+      "building": null,
+      "note": null,
+      "createdDate": "2023-06-09",
+      "createdStamp": "2023/06/09 8:48:29",
+      "createdBy": "Admin",
+      "updatedStamp": "2023/06/13 19:47:23",
+      "updatedBy": "Admin"
+    },
+    {
+      "fmId": "8490A085-E64F-48D9-895B-6A80B025A5A7",
+      "name": "次の現場",
+      "postalCode": null,
+      "address": "静岡県富士市久沢55",
+      "building": null,
+      "note": null,
+      "createdDate": "2023-06-26",
+      "createdStamp": "2023/06/26 10:13:32",
+      "createdBy": "Admin",
+      "updatedStamp": "2023/06/26 10:13:56",
+      "updatedBy": "Admin"
+    }
+  ],
+  "photos": [
+    {
+      "fmId": "3002FBEE-20D4-444C-8BE6-C525C795DE49",
+      "siteFmId": "528571E0-9180-4F07-AFA6-B177C8AFB99F",
+      "number": 1,
+      "serialNumber": null,
+      "photoTitle": "富士山春",
+      "nextPhotoTitle": null,
+      "note": null,
+      "createdStamp": "2023/06/09 8:48:54",
+      "createdBy": "Admin",
+      "updatedStamp": "2023/06/26 10:39:18",
+      "updatedBy": "Admin"
+    },
+    {
+      "fmId": "CEC015DD-1480-49F3-904E-521CF6ABD6D7",
+      "siteFmId": "528571E0-9180-4F07-AFA6-B177C8AFB99F",
+      "number": 2,
+      "serialNumber": null,
+      "photoTitle": "富士山夏",
+      "nextPhotoTitle": null,
+      "note": null,
+      "createdStamp": "2023/06/13 19:48:36",
+      "createdBy": "Admin",
+      "updatedStamp": "2023/06/26 10:39:18",
+      "updatedBy": "Admin"
+    },
+    {
+      "fmId": "2A41FB37-0B7B-4071-82DA-F56837316878",
+      "siteFmId": "8490A085-E64F-48D9-895B-6A80B025A5A7",
+      "number": null,
+      "serialNumber": null,
+      "photoTitle": "現場写真",
+      "nextPhotoTitle": null,
+      "note": null,
+      "createdStamp": "2023/06/26 10:14:12",
+      "createdBy": "Admin",
+      "updatedStamp": "2023/10/16 11:45:41",
+      "updatedBy": "Admin"
+    }
+  ],
+  "settings": [
+    {
+      "fmId": "CF229506-1DD0-4EFF-985F-A1BA9CC915A3",
+      "createdStamp": "2023/06/08 17:50:21",
+      "createdBy": "Admin",
+      "updatedStamp": "2023/06/08 17:50:22",
+      "updatedBy": "Admin"
+    }
+  ]
+}

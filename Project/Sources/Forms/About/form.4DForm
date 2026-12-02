@@ -1,0 +1,66 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 0,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 0,
+  "bottomMargin": 0,
+  "events": [
+    "onLoad"
+  ],
+  "windowTitle": "現場写真管理 について",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "bgRect": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 480,
+          "height": 272,
+          "fill": "#FFFFFF",
+          "stroke": "#FFFFFF"
+        },
+        "aboutTitle": {
+          "type": "text",
+          "text": "現場写真管理",
+          "left": 20,
+          "top": 24,
+          "width": 400,
+          "height": 32,
+          "fontSize": 24,
+          "fontWeight": "bold"
+        },
+        "aboutText": {
+          "type": "text",
+          "text": "4D port of the Claris FileMaker sample app 0123 「現場写真管理 App」.\n\nOriginal app by 株式会社データファーム, published by Claris International Inc.\nThis port re-implements the schema, data and UI on 4D 21.2.",
+          "left": 20,
+          "top": 68,
+          "width": 440,
+          "height": 120
+        },
+        "btnClose": {
+          "type": "button",
+          "text": "閉じる",
+          "left": 380,
+          "top": 220,
+          "width": 80,
+          "height": 32,
+          "action": "cancel"
+        }
+      }
+    }
+  ],
+  "colorScheme": "light"
+}
