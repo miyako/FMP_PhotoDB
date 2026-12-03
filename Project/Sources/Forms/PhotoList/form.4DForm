@@ -9,7 +9,7 @@
   "windowMinHeight": 0,
   "windowMaxWidth": 32767,
   "windowMaxHeight": 32767,
-  "rightMargin": 20,
+  "rightMargin": 0,
   "bottomMargin": 20,
   "events": [
     "onLoad"
@@ -56,7 +56,8 @@
           "hideFocusRing": true,
           "textAlign": "right",
           "stroke": "#FFFFFF",
-          "fill": "transparent"
+          "fill": "transparent",
+          "multiline": "no"
         },
         "inSearch": {
           "type": "input",
@@ -66,7 +67,8 @@
           "top": 68,
           "width": 300,
           "height": 26,
-          "placeholder": "検索"
+          "placeholder": "検索",
+          "multiline": "no"
         },
         "btnSearch": {
           "type": "button",
@@ -97,7 +99,7 @@
           "left": 20,
           "top": 108,
           "width": 600,
-          "height": 336,
+          "height": 400,
           "resizingMode": "legacy",
           "currentItemSource": "Form.selectedPhoto",
           "events": [
@@ -108,7 +110,7 @@
             {
               "name": "colPhoto",
               "dataSource": "This.photo",
-              "width": 80,
+              "width": 110,
               "minWidth": 60,
               "truncateMode": "none",
               "header": {
@@ -119,7 +121,7 @@
             {
               "name": "colTitle",
               "dataSource": "This.photoTitle",
-              "width": 170,
+              "width": 160,
               "minWidth": 100,
               "truncateMode": "none",
               "header": {
@@ -141,7 +143,7 @@
             {
               "name": "colStamp",
               "dataSource": "This.createdStamp",
-              "width": 150,
+              "width": 140,
               "minWidth": 110,
               "truncateMode": "none",
               "header": {
@@ -151,13 +153,14 @@
             }
           ],
           "dataSource": "Form.photos",
-          "listboxType": "collection"
+          "listboxType": "collection",
+          "rowHeight": "76px"
         },
         "btnClose": {
           "type": "button",
           "text": "閉じる",
           "left": 540,
-          "top": 460,
+          "top": 520,
           "width": 80,
           "height": 32,
           "action": "cancel"

@@ -9,7 +9,7 @@
   "windowMinHeight": 0,
   "windowMaxWidth": 32767,
   "windowMaxHeight": 32767,
-  "rightMargin": 20,
+  "rightMargin": 0,
   "bottomMargin": 20,
   "events": [
     "onLoad"
@@ -58,7 +58,8 @@
           "left": 120,
           "top": 72,
           "width": 280,
-          "height": 26
+          "height": 26,
+          "multiline": "no"
         },
         "lblPostal": {
           "type": "text",
@@ -75,7 +76,8 @@
           "left": 120,
           "top": 108,
           "width": 120,
-          "height": 26
+          "height": 26,
+          "multiline": "no"
         },
         "lblAddress": {
           "type": "text",
@@ -92,7 +94,8 @@
           "left": 120,
           "top": 144,
           "width": 380,
-          "height": 26
+          "height": 26,
+          "multiline": "no"
         },
         "lblBuilding": {
           "type": "text",
@@ -109,7 +112,8 @@
           "left": 120,
           "top": 180,
           "width": 380,
-          "height": 26
+          "height": 26,
+          "multiline": "no"
         },
         "lblNote": {
           "type": "text",
@@ -147,7 +151,8 @@
           "width": 220,
           "height": 160,
           "enterable": false,
-          "pictureFormat": "proportionalCenter"
+          "pictureFormat": "proportionalCenter",
+          "multiline": "no"
         },
         "lblCount": {
           "type": "text",
@@ -168,7 +173,8 @@
           "enterable": false,
           "borderStyle": "none",
           "hideFocusRing": true,
-          "textAlign": "right"
+          "textAlign": "right",
+          "multiline": "no"
         },
         "lblLast": {
           "type": "text",
@@ -188,7 +194,8 @@
           "height": 26,
           "enterable": false,
           "borderStyle": "none",
-          "hideFocusRing": true
+          "hideFocusRing": true,
+          "multiline": "no"
         },
         "photoList": {
           "type": "listbox",
@@ -206,7 +213,7 @@
             {
               "name": "colTitle",
               "dataSource": "This.photoTitle",
-              "width": 130,
+              "width": 115,
               "minWidth": 80,
               "truncateMode": "none",
               "header": {
@@ -217,7 +224,7 @@
             {
               "name": "colStamp",
               "dataSource": "This.createdStamp",
-              "width": 110,
+              "width": 105,
               "minWidth": 90,
               "truncateMode": "none",
               "header": {

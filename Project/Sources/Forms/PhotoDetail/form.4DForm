@@ -9,7 +9,7 @@
   "windowMinHeight": 0,
   "windowMaxWidth": 32767,
   "windowMaxHeight": 32767,
-  "rightMargin": 20,
+  "rightMargin": 0,
   "bottomMargin": 20,
   "events": [
     "onLoad"
@@ -52,7 +52,8 @@
           "width": 300,
           "height": 380,
           "enterable": false,
-          "pictureFormat": "proportionalCenter"
+          "pictureFormat": "proportionalCenter",
+          "multiline": "no"
         },
         "lblTitle": {
           "type": "text",
@@ -69,7 +70,8 @@
           "left": 450,
           "top": 76,
           "width": 170,
-          "height": 26
+          "height": 26,
+          "multiline": "no"
         },
         "lblSite": {
           "type": "text",
@@ -89,7 +91,8 @@
           "height": 26,
           "enterable": false,
           "borderStyle": "none",
-          "hideFocusRing": true
+          "hideFocusRing": true,
+          "multiline": "no"
         },
         "lblStamp": {
           "type": "text",
@@ -109,7 +112,8 @@
           "height": 26,
           "enterable": false,
           "borderStyle": "none",
-          "hideFocusRing": true
+          "hideFocusRing": true,
+          "multiline": "no"
         },
         "lblNote": {
           "type": "text",
@@ -135,7 +139,7 @@
           "text": "写真を拡大",
           "left": 340,
           "top": 468,
-          "width": 110,
+          "width": 90,
           "height": 32,
           "events": [
             "onClick"
