@@ -153,5 +153,6 @@
       }
     }
   ],
-  "colorScheme": "light"
+  "colorScheme": "light",
+  "menuBar": "Menu Bar #1"
 }

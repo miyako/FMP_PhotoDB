@@ -99,7 +99,7 @@
           "left": 20,
           "top": 108,
           "width": 600,
-          "height": 400,
+          "height": 460,
           "resizingMode": "legacy",
           "currentItemSource": "Form.selectedPhoto",
           "events": [
@@ -160,7 +160,7 @@
           "type": "button",
           "text": "閉じる",
           "left": 540,
-          "top": 520,
+          "top": 580,
           "width": 80,
           "height": 32,
           "action": "cancel"
@@ -168,5 +168,6 @@
       }
     }
   ],
-  "colorScheme": "light"
+  "colorScheme": "light",
+  "menuBar": "Menu Bar #1"
 }

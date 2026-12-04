@@ -114,6 +114,21 @@ Window behaviour follows the 4dstartup pattern: one UI process, windows
 reused by title, `DIALOG(...; *)` chains, Accept/Cancel actions on the
 detail forms.
 
+Menu wiring notes (both failures observed live on 21.2 and fixed):
+
+* Every form carries the associated menu bar (`"menuBar": "Menu Bar #1"`),
+  so the bar is installed automatically whenever a form window is
+  frontmost; `SET MENU BAR(1)` in the start method keeps it after the
+  last window closes.
+* Menu item methods (`m_SiteList` / `m_PhotoList` / `m_About`) open their
+  windows **directly in the current process**. An earlier version hopped
+  through `CALL WORKER(1; …)`, which deadlocked: with a form displayed,
+  worker 1 is busy inside its own `DIALOG` loop and the queued message
+  never runs, so the menu appeared dead; with every window closed, the
+  bar had no live process behind it. The direct open is a nested
+  `DIALOG(...; *)` from a displayed form and a fresh window in idle
+  process 1 otherwise.
+
 ## fmptools chokepoints hit on this file
 
 1. **Chunk code 0x25** — written by FileMaker Pro 21.0.1 saves. Stock

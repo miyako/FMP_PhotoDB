@@ -1,10 +1,5 @@
 // menu bar: 写真一覧
+// Runs in the frontmost window's process (or idle process 1): open the
+// window directly, never through CALL WORKER(1; …) -- see m_SiteList.
 
-#DECLARE($params : Object)
-
-If (Count parameters=0)
-	CALL WORKER(1; Current method name; {})
-	return 
-End if 
-
-OpenWindow("PhotoList"; "写真一覧"; $params; False)
+OpenWindow("PhotoList"; "写真一覧"; New object(); False)
