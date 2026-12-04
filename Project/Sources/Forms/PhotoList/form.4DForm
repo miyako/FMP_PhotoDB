@@ -116,7 +116,9 @@
               "header": {
                 "name": "hdrPhoto",
                 "text": "写真"
-              }
+              },
+              "pictureFormat": "scaled",
+              "dataSourceTypeHint": "picture"
             },
             {
               "name": "colTitle",
