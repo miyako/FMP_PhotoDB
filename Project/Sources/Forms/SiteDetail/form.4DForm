@@ -240,7 +240,7 @@
           "type": "button",
           "text": "撮影を開始",
           "left": 20,
-          "top": 468,
+          "top": 524,
           "width": 110,
           "height": 32,
           "events": [
@@ -252,7 +252,7 @@
           "type": "button",
           "text": "保存",
           "left": 440,
-          "top": 468,
+          "top": 524,
           "width": 80,
           "height": 32,
           "events": [
@@ -264,7 +264,7 @@
           "type": "button",
           "text": "閉じる",
           "left": 540,
-          "top": 468,
+          "top": 524,
           "width": 80,
           "height": 32,
           "action": "cancel"
